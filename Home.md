@@ -1,5 +1,7 @@
 Welcome to the IcePlus wiki!
 
+![](http://javid.ddns.net/tModLoader/widget/widgetimage/IcePlus.png)
+
 The IcePlus mod is a mod for Terraria that adds a few items to your world after defeating the Eater of Worlds or Brain of Cthulu. 4 new weapons, 1 new armor set, and 1 new summon!
 
 # Crafting
