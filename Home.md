@@ -11,5 +11,6 @@ Ice Bolts (x50) | 1 ![](https://github.com/winggar/IcePlus/blob/master/Items/Ice
 Ice Dirk | 10 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceSpike.png?raw=true), and 3 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceTear.png?raw=true)  <br>
 Ice Staff | 15 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceSpike.png?raw=true), and 8 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceTear.png?raw=true)  <br>
 Icicle Launcher | 15 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceSpike.png?raw=true), and 5 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceTear.png?raw=true)  <br>
-Fluffy Armor | 32 ![](https://github.com/winggar/IcePlus/blob/master/Items/SnowyFur.png?raw=true), 10 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceSpike.png?raw=true), and 2 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceTear.png?raw=true) <br>
+Fluffy Armor | 32 ![](https://github.com/winggar/IcePlus/blob/master/Items/SnowyFur.png?raw=true), 10 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceSpike.png?raw=true), and 2 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceTear.png?raw=true) 
+ (Total) <br>
 
