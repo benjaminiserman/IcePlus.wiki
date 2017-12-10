@@ -14,3 +14,19 @@ Icicle Launcher | 15 ![](https://github.com/winggar/IcePlus/blob/master/Items/Ic
 Fluffy Armor | 32 ![](https://github.com/winggar/IcePlus/blob/master/Items/SnowyFur.png?raw=true), 10 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceSpike.png?raw=true), and 2 ![](https://github.com/winggar/IcePlus/blob/master/Items/IceTear.png?raw=true) 
  (Total) <br>
 
+# Items
+
+### Weapons
+![](https://github.com/winggar/IcePlus/blob/master/Items/Weapons/FlinxStaff.png?raw=true) Flinx Staff | Summons a cute snow flinx to fight for you. <br>
+![](https://github.com/winggar/IcePlus/blob/master/Items/Weapons/Glacier.png?raw=true) Glacier | An ice flail that emits light. <br>
+![](https://github.com/winggar/IcePlus/blob/master/Items/Weapons/IceDirk.png?raw=true) Ice Dirk | A high DPS shortsword-type weapon. <br>
+![](https://github.com/winggar/IcePlus/blob/master/Items/Weapons/IceStaff.png?raw=true) Ice Staff | A new addition to the gem staves. <br>
+![](https://github.com/winggar/IcePlus/blob/master/Items/Weapons/IcicleLauncher.png?raw=true) Icicle Launcher | A repeater-like weapon that can fire Ice Bolts or Stakes. <br>
+
+### Ammunition
+![](https://github.com/winggar/IcePlus/blob/master/Items/Weapons/IceBolt.png?raw=true) Ice Bolt | An icicle. Can be fired from the Icicle Launcher or Stake Launcher.
+
+### Armor
+![](https://github.com/winggar/IcePlus/blob/master/Items/Armor/FluffyCap.png?raw=true) ![](https://github.com/winggar/IcePlus/blob/master/Items/Armor/FluffyCoat.png?raw=true) ![](https://github.com/winggar/IcePlus/blob/master/Items/Armor/FluffyPants.png?raw=true)  Fluffy Armor | An armor made from flinx pelts. +18 Defense, 35% increased minion damage, and immunity to the debuffs "Frozen" and "Chilled".
+
+
