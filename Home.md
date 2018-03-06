@@ -31,4 +31,8 @@ Fluffy Armor | 32 ![](https://github.com/winggar/IcePlus/blob/master/Items/Snowy
 ### Armor
 ![](https://github.com/winggar/IcePlus/blob/master/Items/Armor/FluffyCap.png?raw=true) ![](https://github.com/winggar/IcePlus/blob/master/Items/Armor/FluffyCoat.png?raw=true) ![](https://github.com/winggar/IcePlus/blob/master/Items/Armor/FluffyPants.png?raw=true)  Fluffy Armor | An armor made from flinx pelts. +18 Defense, 35% increased minion damage, and immunity to the debuffs "Frozen" and "Chilled".
 
+## Compatibility
+Due to the fact that spawns from other mods can crowd out the vanilla monsters used in the Ice Plus mod, options have been added to use the mods' monsters' drops instead.
+
+
 
